@@ -5,7 +5,7 @@
 ![Framework](https://img.shields.io/badge/Framework-LangChain%20%7C%20Pydantic%20v2-green.svg)
 ![API Providers](https://img.shields.io/badge/Providers-Groq%20%7C%20OpenRouter-orange.svg)
 ![Async Core](https://img.shields.io/badge/Architecture-AsyncIO%20Concurrent-purple.svg)
-![License](https://img.shields.io/badge/License-MIT-yellow%22)
+![License[](https://img.shields.io/badge/License-MIT-yellow%22)](https://img.shields.io/badge/License-MIT-yellow%22)
 
 ---
 
